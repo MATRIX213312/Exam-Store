@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Товары - экзамен</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header>
+      <h1>Store</h1>
+      <section class="box-inputs">
+        <button class="btn-reg">
+            <a href="reg.html">Register</a>
+        </button>
+        <input type="search" placeholder="Search by name" id="inpSearch" />
+        <select class="selects">
+          <option value="all">All Products</option>
+          <option value="womens">Womens</option>
+          <option value="mens">Mens</option>
+          <option value="jewelers">Jewelers</option>
+          <option value="electronics">Electronics</option>
+        </select>
+        <select class="selects">
+          <option value="expensive">Expensive</option>
+          <option value="cheap">Cheap</option>
+        </select>
+      </section>
+    </header>
+
+    <main>
+      <div class="products" id="products"></div>
+      <div class="total-box">Общая сумма: $<span id="total">0</span></div>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
